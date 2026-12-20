@@ -90,3 +90,7 @@ The internet did the oversight for free.
 A company published a count. A researcher published a larger table and reported the hole he had used. Volunteers published the poles they could see. A timeline published the link. Reporters published the argument. This repository publishes the file, so the next person does not have to ask.
 
 If you have a correction, open an issue. If you have a newer public table with a checksum, send that. Do not send exploits. Do not send anyone’s private life. The map is of devices, not of neighbors.
+
+## Licensing
+
+[MITNC-1.0](LICENSE) (LicenseRef-MITNC-1.0) applies only to eligible original application software and technical tooling. The mirrored public camera dataset is excluded and remains under its publisher's rights and attribution. OpenStreetMap data retains its separate ODbL terms. All provenance, attribution and non-affiliation notices remain in force.
