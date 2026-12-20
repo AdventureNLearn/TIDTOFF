@@ -1,6 +1,7 @@
-MITNC-1.0 applies solely to original application software and technical tooling in this repository to the extent AdventureNLearn holds relicensing rights. The public camera table at public/data/cameras.archive and its schema, manifest, coordinates, records and associated data are third-party material published by Joshua Michael and are expressly excluded from this grant; the publisher's terms, attribution and rights control. OpenStreetMap data and Open Database License rights are separate and unaffected. DeFlock material, third-party imagery, reporting, quoted research, trademarks, creative IP, contributor-owned material and all other imported or third-party content retain their existing rights and are excluded. Historical grants and all third-party notices remain intact. Existing provenance, privacy, accuracy and non-affiliation disclaimers remain unchanged.
+Repository scope notice:
+MITNC-1.0 applies only to eligible original application code, map/rendering code, build scripts and technical tooling to the extent AdventureNLearn holds relicensing rights. The mirrored camera/device table, its rows, coordinates, source publisher's map and data, OpenStreetMap material, third-party records, contributor-owned material and all imported source content are excluded and retain their existing rights, attribution and provenance. This license does not relicense the underlying dataset or imply ownership of its contents.
 
-MIT + NO CLAUDE License (MITNC-1.0)
+MIT No Anthropic License (MITNC-1.0)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2026 AdventureNLearn
